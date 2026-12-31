@@ -2,19 +2,19 @@ const tracks = [
   {
     title: 'SoundHelix Song 1',
     artist: 'T. Schürger',
-    src: 'music/SoundHelix-Song-1.mp3',
+    src: 'SoundHelix-Song-1.mp3',
     style: 'thumb-one'
   },
   {
     title: 'SoundHelix Song 2',
     artist: 'T. Schürger',
-    src: 'music/SoundHelix-Song-2.mp3',
+    src: 'SoundHelix-Song-2.mp3',
     style: 'thumb-two'
   },
   {
     title: 'SoundHelix Song 3',
     artist: 'T. Schürger',
-    src: 'music/SoundHelix-Song-3.mp3',
+    src: 'SoundHelix-Song-3.mp3',
     style: 'thumb-three'
   }
 ];
